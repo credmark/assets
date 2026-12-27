@@ -40,7 +40,7 @@
     "@types/node": "^13.13.17",
     "@typescript-eslint/eslint-plugin": "^8.71.0",
     "@typescript-eslint/parser": "^8.71.0",
-    "axios": "^0.34.0",
+    "axios": "^0.36.0",
     "bignumber.js": "^9.0.0",
     "bip44-constants": "^8.0.49",
     "bluebird": "^3.7.2",
